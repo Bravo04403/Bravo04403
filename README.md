@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi 👋 I'm Rishi Badhe
 
-<!--
-**Bravo04403/Bravo04403** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Student  
+💻 Python & Django Learner  
+🌱 Exploring Machine Learning  
+🚀 Building projects step by step  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+- Python
+- Django (Learning)
+- HTML/CSS
+- SQL (Basics)
+
+---
+
+## 📌 Current Focus
+- Building real-world projects
+- Improving Git & GitHub
+- Learning Full Stack Development
+
+---
+
